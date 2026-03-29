@@ -18,7 +18,7 @@ const properties: Property[] = [
   {
     id: "1",
     title: "The Bel Air Estate",
-    image: "https://images.unsplash.com/photo-1613490908836-e179bc1c14b2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
     price: "$35,000,000",
     location: "Beverly Hills, CA",
     beds: 7,
@@ -28,7 +28,7 @@ const properties: Property[] = [
   {
     id: "2",
     title: "Manhattan Penthouse",
-    image: "https://images.unsplash.com/photo-1628172960627-8898144214dc?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
     price: "$28,500,000",
     location: "New York City, NY",
     beds: 5,
